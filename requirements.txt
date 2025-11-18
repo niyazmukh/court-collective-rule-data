@@ -1,0 +1,13 @@
+selenium>=4.0.0
+# pandas 2.2.3+ is the first line to support Python 3.13
+# see official release notes: https://pandas.pydata.org/docs/dev/whatsnew/v2.2.3.html
+pandas>=2.2.3
+openpyxl>=3.1.5
+webdriver-manager>=4.0.2
+requests>=2.32.5
+python-dateutil>=2.9.0.post0
+# lxml 6.x provides wheels for CPython 3.13
+lxml>=6.0.2
+tqdm>=4.67.1
+loguru>=0.7.3
+img2pdf>=0.5.1

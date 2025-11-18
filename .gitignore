@@ -1,0 +1,53 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env/
+.python-version
+
+# Packaging / build artifacts
+build/
+dist/
+.eggs/
+*.egg-info/
+pip-wheel-metadata/
+*.manifest
+
+# Testing & coverage
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# IDE / editor noise
+.vscode/
+.idea/
+*.code-workspace
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Logs and telemetry
+logs/
+*.log
+
+# Runtime state files
+links_status.json
+pipeline_state.json
+
+# Downloads and generated exports
+downloads/
+*.xlsx
+*.xls
+*.csv
+
+# Temporary data caches
+*.tmp
+*.bak
+*.swp
